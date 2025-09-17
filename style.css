@@ -1,0 +1,115 @@
+#header{
+    color: green;
+    background-color: white;
+}
+#menu{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+#menu li{
+    display: inline-block;
+}
+#menu li a {
+    text-decoration: none;
+    color:black;
+    padding:15px 10px;
+    display: block;
+}
+#menu .btn{
+background-color: transparent;
+border: 1px solid green;
+border-radius: 20px;
+padding:10px 20px;
+color:green;
+}
+.main-heading .btn{
+text:green;
+background-color:white;
+border: 1px solid green;
+border-radius: 20px;
+padding:10px 20px;
+color:green; 
+}
+.spaced-columns{
+    padding-left: 20px;
+    padding-right:20px;
+}
+
+.container.section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;      
+    height: 100vh;            
+    text-align: center;
+}
+body {
+    background-color: #f8f9fa;
+}
+
+.alert-warning {
+    border: 1px solid red;
+}
+
+h5 {
+    font-weight: bold;
+}
+
+img {
+    max-width: 50%;
+    height: auto;
+}
+/* Container & Layout */
+.container {
+  padding: 40px 20px;
+}
+
+.banner-title {
+  background-color: #f9f9fb;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Title */
+.banner-title .title {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+/* Lead Paragraph */
+.banner-title .lead {
+  font-size: 14px;
+  font-weight: bold;
+  color: #00A562;
+  margin-bottom: 10px
+}
+/* Subscribe Section */
+.subscribe-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.subscribe-section ul {
+  font-size: 1rem;
+}
+
+.subscribe-section .btn-success {
+  border-radius: 25px;
+  padding: 12px 30px;
+}
+
+/* Footer */
+.footer h6 {
+  margin-bottom: 15px;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer a:hover {
+  color: #28a745;
+}
